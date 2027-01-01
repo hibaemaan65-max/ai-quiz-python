@@ -1,7 +1,8 @@
 # AI Quiz
 
-A fullscreen AI quiz desktop game written in Python with Tkinter. It uses only
-Python's standard library and runs offline.
+A fullscreen AI quiz desktop game written in Python with Tkinter. This is the
+exact attached `ai_quiz_20.py` game, packaged for Windows. It uses only Python's
+standard library and runs offline.
 
 ## Download for Windows
 
